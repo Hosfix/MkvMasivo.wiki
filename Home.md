@@ -17,3 +17,6 @@ El fichero debe encontrarse en la misma carpeta que el ejecutable mkvmerge.exe.
 [![idiomas.png](https://i.postimg.cc/65vPPDVn/image.png)](https://postimg.cc/RNvG6pDZ)
 Pasa el orden de las pistas lo siguiente:
 [![image.png](https://i.postimg.cc/W3Z9yZgj/image.png)](https://postimg.cc/MMWbMv9r)
+6. Una vez sabemos que hay que utilizar copiamos y pegamos utilizando los botones del programa
+[![image.png](https://i.postimg.cc/zfZHjRzT/image.png)](https://postimg.cc/874CkcrC)
+7. Con esto solo nos falta seleccionar donde se van a guardar nuestros ficheros y comenzará el proceso.
