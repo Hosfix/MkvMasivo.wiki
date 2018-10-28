@@ -20,3 +20,4 @@ Pasa el orden de las pistas lo siguiente:
 6. Una vez sabemos que hay que utilizar copiamos y pegamos utilizando los botones del programa
 [![image.png](https://i.postimg.cc/zfZHjRzT/image.png)](https://postimg.cc/874CkcrC)
 7. Con esto solo nos falta seleccionar donde se van a guardar nuestros ficheros y comenzará el proceso.
+[![image.png](https://i.postimg.cc/wvtvYqj9/image.png)](https://postimg.cc/zbr5n1hQ)
