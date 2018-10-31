@@ -13,10 +13,8 @@ El fichero debe encontrarse en la misma carpeta que el ejecutable mkvmerge.exe.
 4. Seleccionamos la carpeta donde se encuentran nuestros ficheros
 5. Seleccionamos la o las extensiones de los ficheros a modificar
 [![image.png](https://i.postimg.cc/nVTprwDW/image.png)](https://postimg.cc/xqkWF5gG)
-6. Ahora debemos rellenar los idiomas y el track order para eso volveremos al MkvToolNix. Para los idiomas debemos seleccionar lo siguiente:
-[![idiomas.png](https://i.postimg.cc/65vPPDVn/image.png)](https://postimg.cc/RNvG6pDZ)
-Pasa el orden de las pistas lo siguiente:
-[![image.png](https://i.postimg.cc/W3Z9yZgj/image.png)](https://postimg.cc/MMWbMv9r)
+6. Ahora debemos rellenar el comando de ejemplo:
+[![image.png](https://i.postimg.cc/tg9BsDPr/image.png)](https://postimg.cc/k2hQZQT8)
 7. Una vez sabemos que hay que utilizar copiamos y pegamos utilizando los botones del programa
 [![image.png](https://i.postimg.cc/zfZHjRzT/image.png)](https://postimg.cc/874CkcrC)
 8. Con esto solo nos falta seleccionar donde se van a guardar nuestros ficheros y comenzará el proceso.
