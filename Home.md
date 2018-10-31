@@ -16,5 +16,6 @@ El fichero debe encontrarse en la misma carpeta que el ejecutable mkvmerge.exe.
 6. Ahora debemos copiar el comando que nos ofrece el MkvToolNix:
 [![image.png](https://i.postimg.cc/tg9BsDPr/image.png)](https://postimg.cc/k2hQZQT8)
 7. Una vez sabemos que hay que utilizar copiamos y pegamos utilizando el botón del programa
+[![image.png](https://i.postimg.cc/wvXJDdpL/image.png)](https://postimg.cc/FdK7Q81H)
 8. Con esto solo nos falta seleccionar donde se van a guardar nuestros ficheros y comenzará el proceso.
-[![image.png](https://i.postimg.cc/wvtvYqj9/image.png)](https://postimg.cc/zbr5n1hQ)
+[![image.png](https://i.postimg.cc/hGpRvXJd/image.png)](https://postimg.cc/kV6phXvJ)
